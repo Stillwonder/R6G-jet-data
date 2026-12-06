@@ -1,0 +1,10 @@
+{
+  "figures": [
+    "7",
+    "8",
+    "11",
+    "S11"
+  ],
+  "data_source": "current V66 tables and stored simulation arrays",
+  "rendering": "new portable data plots; reference PDFs retain exact manuscript artwork"
+}
