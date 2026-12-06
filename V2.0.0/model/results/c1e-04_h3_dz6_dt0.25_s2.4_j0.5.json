@@ -1,0 +1,59 @@
+{
+  "input_J_per_m": 0.3336685481463292,
+  "raw_ray_centroid_y_over_R": 0.04638572735035594,
+  "projected_smoothed_centroid_y_over_R": 0.04704102437140279,
+  "edge_reassigned_fraction": 0.006166264072225856,
+  "projection_energy_relative_residual": 2.220446049250313e-16,
+  "smoothing_um": 2.4,
+  "tag": "c1e-04_h3_dz6_dt0.25_s2.4_j0.5",
+  "c_mol_L": 0.0001,
+  "h_um": 3.0,
+  "dz_um": 6.0,
+  "dt_ns": 0.25,
+  "Jmin": 0.5,
+  "rays": 192,
+  "optical_ds_um": 1.0,
+  "optical_dt_ns": 0.15,
+  "grid_shape": [
+    69,
+    69,
+    81
+  ],
+  "CFL": 0.145,
+  "pstar_MPa": 7.044577430762322,
+  "mean_q_J_m3": 11405406.597070388,
+  "downstream_half_heat_fraction": 0.5179530607005921,
+  "metrics": {
+    "50": {
+      "mean_interior_tension_over_pstar": 0.16429747459104233,
+      "negative_area_fraction_interior": 0.48962304108428634,
+      "tensile_weighted_centroid_y_over_R": 0.24452014184481313,
+      "downstream_half_tensile_weight_fraction": 0.707177996635437
+    },
+    "75": {
+      "mean_interior_tension_over_pstar": 0.4859335799829755,
+      "negative_area_fraction_interior": 0.9915290131300296,
+      "tensile_weighted_centroid_y_over_R": 0.09272997859804619,
+      "downstream_half_tensile_weight_fraction": 0.6425782442092896
+    },
+    "90": {
+      "mean_interior_tension_over_pstar": 0.7480551278316974,
+      "negative_area_fraction_interior": 0.9991529013130029,
+      "tensile_weighted_centroid_y_over_R": 0.04171717817835677,
+      "downstream_half_tensile_weight_fraction": 0.5464067459106445
+    },
+    "100": {
+      "mean_interior_tension_over_pstar": 0.8735313267164139,
+      "negative_area_fraction_interior": 0.9983058026260059,
+      "tensile_weighted_centroid_y_over_R": 0.017995956483774764,
+      "downstream_half_tensile_weight_fraction": 0.4878145456314087
+    },
+    "115": {
+      "mean_interior_tension_over_pstar": 0.977077001158873,
+      "negative_area_fraction_interior": 0.9974587039390089,
+      "tensile_weighted_centroid_y_over_R": -0.014003386316328503,
+      "downstream_half_tensile_weight_fraction": 0.4569984972476959
+    }
+  },
+  "scope": "Regularized refracted source; 3D linear single-phase wave; 6 ns uniform heat rate; 15 mJ incident pulse; no cavitation feedback."
+}

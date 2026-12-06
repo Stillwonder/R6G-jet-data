@@ -1,0 +1,21 @@
+{
+  "tag": "v34_acoustic_c1e-04_h1.5_Gaussian",
+  "c": 0.0001,
+  "h_um": 1.5,
+  "dy_um": 1.5,
+  "dz_um": 3.0,
+  "dt_ns": 0.25,
+  "profile": "Gaussian",
+  "temporal_heat_integral": 1.0,
+  "gaussian_centroid_ns": 3,
+  "time_convention": "rectangular onset / leading Gaussian FWHM edge",
+  "center_min_60_115ns_MPa": -34.42686462402344,
+  "center_min_time_ns": 90.25,
+  "Fplus50": 0.7136960625648499,
+  "pstar_MPa": 7.0445774307623195,
+  "grid_shape": [
+    133,
+    133,
+    161
+  ]
+}

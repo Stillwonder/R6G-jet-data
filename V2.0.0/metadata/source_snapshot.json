@@ -1,0 +1,9 @@
+{
+  "main_pdf_sha256": "54c8be82b3c63874a7d6f1381429dbbc1bac5d4c7989581c87e88344a15ba3f6",
+  "supplement_pdf_sha256": "6fd0147ad5dd3b3a64c74cf6a152278d3b96c738f85b9057cae7d5cb02d1f1be",
+  "source_zip_sha256": "61060daf7b173d6a1832a81a46de4d47e80a27618f655015b7d1e42fd415db92",
+  "zenodo_before_doi": "10.5281/zenodo.24359532",
+  "zenodo_download_md5": "ea0c121a8c06985cd5dc2b73a6f9ee2a",
+  "github_before_tree_sha": "ee0511c686b37fc7a1b7f7c1bb08076562b19565",
+  "github_before_snapshot_zip_sha256": "193fde6176666a732e3501614ffb0c24ef432e054e5e305435607d1e14ded377"
+}

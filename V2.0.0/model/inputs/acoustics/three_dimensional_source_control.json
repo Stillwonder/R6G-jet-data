@@ -1,0 +1,298 @@
+{
+  "source_sha256_h3": "aff373eb7d0c8ae5aa34c5d773a01a833dfbd9b4623b05658b8e5803826b707e",
+  "z_profile": "exp(-2 z^2 / w^2), w=1 mm, truncated at z=+/-240um; no end return to center before 125ns",
+  "model": "linear single-phase 3D pressure wave, 6ns top-hat, p=0 cylinder and z ends; no cavitation, 2D heat slices extruded with measured separability check",
+  "grids": {
+    "h3_dz6_dt0.3": {
+      "grid_shape": [
+        69,
+        69,
+        81
+      ],
+      "saved_source_sha256": "aff373eb7d0c8ae5aa34c5d773a01a833dfbd9b4623b05658b8e5803826b707e",
+      "saved_yz_factorization_relative_L2": 0.0017238837995309085,
+      "CFL": 0.174,
+      "optics": {
+        "rays": 96,
+        "ds_um": 2.0,
+        "dt_ns": 0.3,
+        "saved_source_midplane_J_per_m": 0.3068381271217102,
+        "straight_source_midplane_J_per_m": 0.30683812712171016,
+        "refracted_native_midplane_J_per_m": 0.33366945020596167,
+        "matched_refracted_midplane_J_per_m": 0.3068381271217102,
+        "source_centroids_y_over_R": {
+          "straight": -0.028693361985923607,
+          "refracted": 0.04703543171398352
+        }
+      },
+      "comparisons": {
+        "projected_vs_saved": {
+          "50": {
+            "relative_L2": 0.06602251852839612,
+            "correlation": 0.9977838887890376,
+            "negative_fraction_straight": 0.6929267259635747,
+            "negative_fraction_refracted": 0.6929267259635747
+          },
+          "75": {
+            "relative_L2": 0.06724073141620783,
+            "correlation": 0.995277158012046,
+            "negative_fraction_straight": 0.9707750952986023,
+            "negative_fraction_refracted": 0.9724692926725964
+          },
+          "90": {
+            "relative_L2": 0.04104955701854496,
+            "correlation": 0.9985961141165591,
+            "negative_fraction_straight": 1.0,
+            "negative_fraction_refracted": 1.0
+          },
+          "100": {
+            "relative_L2": 0.03763942516808052,
+            "correlation": 0.9987823205825984,
+            "negative_fraction_straight": 1.0,
+            "negative_fraction_refracted": 1.0
+          },
+          "115": {
+            "relative_L2": 0.038679919165047726,
+            "correlation": 0.9982249535876294,
+            "negative_fraction_straight": 1.0,
+            "negative_fraction_refracted": 1.0
+          }
+        },
+        "refracted_vs_projected_equal_heat": {
+          "50": {
+            "relative_L2": 0.7772794407423771,
+            "correlation": 0.7191626296563715,
+            "negative_fraction_straight": 0.6929267259635747,
+            "negative_fraction_refracted": 0.4913172384582804
+          },
+          "75": {
+            "relative_L2": 0.7647106633292557,
+            "correlation": 0.45465691060586466,
+            "negative_fraction_straight": 0.9724692926725964,
+            "negative_fraction_refracted": 0.9915290131300296
+          },
+          "90": {
+            "relative_L2": 0.4802807473696053,
+            "correlation": 0.804283456180942,
+            "negative_fraction_straight": 1.0,
+            "negative_fraction_refracted": 0.9991529013130029
+          },
+          "100": {
+            "relative_L2": 0.4146137724180494,
+            "correlation": 0.8546798261432804,
+            "negative_fraction_straight": 1.0,
+            "negative_fraction_refracted": 0.9983058026260059
+          },
+          "115": {
+            "relative_L2": 0.40431524745421016,
+            "correlation": 0.8174728418031361,
+            "negative_fraction_straight": 1.0,
+            "negative_fraction_refracted": 0.9974587039390089
+          }
+        }
+      },
+      "comparison_with_V29_baseline_trace": {
+        "reference_trace_sha256": "77435a28c4341c9ab7d4e88de4f79bea8a200c92ab89d9016ce255ec1288d6a3",
+        "reference_dt_ns": 0.3,
+        "max_abs_deviation_MPa_10_115ns": 0.03737099365234542,
+        "relative_L2_10_115ns": 0.0006437450740095882,
+        "p90_model_MPa": -40.829071044921875,
+        "p90_V29_MPa": -40.82504
+      }
+    },
+    "h2_dz4_dt0.3": {
+      "grid_shape": [
+        101,
+        101,
+        121
+      ],
+      "saved_source_sha256": "72690a1ba833d7ed656abade7a670dad3e8b2f4d0d44f3ddbd9156c0db88b7f8",
+      "saved_yz_factorization_relative_L2": 0.0014105621236551325,
+      "CFL": 0.261,
+      "optics": {
+        "rays": 192,
+        "ds_um": 1.0,
+        "dt_ns": 0.15,
+        "saved_source_midplane_J_per_m": 0.30683795568676525,
+        "straight_source_midplane_J_per_m": 0.30683795568676525,
+        "refracted_native_midplane_J_per_m": 0.3336685481463292,
+        "matched_refracted_midplane_J_per_m": 0.30683795568676525,
+        "source_centroids_y_over_R": {
+          "straight": -0.028659181079673038,
+          "refracted": 0.0470005423775989
+        }
+      },
+      "comparisons": {
+        "projected_vs_saved": {
+          "50": {
+            "relative_L2": 0.051881663270036266,
+            "correlation": 0.9986346289973684,
+            "negative_fraction_straight": 0.7047221695429546,
+            "negative_fraction_refracted": 0.7051014602692964
+          },
+          "75": {
+            "relative_L2": 0.05173303333942956,
+            "correlation": 0.9973175813105467,
+            "negative_fraction_straight": 0.9730703584297364,
+            "negative_fraction_refracted": 0.9743978759719325
+          },
+          "90": {
+            "relative_L2": 0.03811828015990988,
+            "correlation": 0.9988361492223576,
+            "negative_fraction_straight": 1.0,
+            "negative_fraction_refracted": 1.0
+          },
+          "100": {
+            "relative_L2": 0.030120893375587925,
+            "correlation": 0.9993046825717716,
+            "negative_fraction_straight": 1.0,
+            "negative_fraction_refracted": 1.0
+          },
+          "115": {
+            "relative_L2": 0.03129698731952657,
+            "correlation": 0.9989528736912152,
+            "negative_fraction_straight": 1.0,
+            "negative_fraction_refracted": 1.0
+          }
+        },
+        "refracted_vs_projected_equal_heat": {
+          "50": {
+            "relative_L2": 0.7781166989457763,
+            "correlation": 0.7200963544326814,
+            "negative_fraction_straight": 0.7051014602692964,
+            "negative_fraction_refracted": 0.5099563815664707
+          },
+          "75": {
+            "relative_L2": 0.7498313142061002,
+            "correlation": 0.4748598861796483,
+            "negative_fraction_straight": 0.9743978759719325,
+            "negative_fraction_refracted": 0.9935520576521905
+          },
+          "90": {
+            "relative_L2": 0.48111838791042144,
+            "correlation": 0.8060551367924413,
+            "negative_fraction_straight": 1.0,
+            "negative_fraction_refracted": 1.0
+          },
+          "100": {
+            "relative_L2": 0.4087850531706466,
+            "correlation": 0.8596109842303474,
+            "negative_fraction_straight": 1.0,
+            "negative_fraction_refracted": 1.0
+          },
+          "115": {
+            "relative_L2": 0.40400709812601265,
+            "correlation": 0.8163232794294678,
+            "negative_fraction_straight": 1.0,
+            "negative_fraction_refracted": 0.9996207092736583
+          }
+        }
+      },
+      "comparison_with_V29_baseline_trace": {
+        "reference_trace_sha256": "9a5496969c1fc67b253465d03b10cbfb58cc76fe2b92deac3efecf30070708f8",
+        "reference_dt_ns": 0.3,
+        "max_abs_deviation_MPa_10_115ns": 0.08393628686523158,
+        "relative_L2_10_115ns": 0.0013293233610974075,
+        "p90_model_MPa": -52.854251861572266,
+        "p90_V29_MPa": -52.79682
+      }
+    },
+    "h2_dz4_dt0.25": {
+      "grid_shape": [
+        101,
+        101,
+        121
+      ],
+      "saved_source_sha256": "72690a1ba833d7ed656abade7a670dad3e8b2f4d0d44f3ddbd9156c0db88b7f8",
+      "saved_yz_factorization_relative_L2": 0.0014105621236551325,
+      "CFL": 0.21750000000000003,
+      "optics": {
+        "rays": 192,
+        "ds_um": 1.0,
+        "dt_ns": 0.15,
+        "saved_source_midplane_J_per_m": 0.30683795568676525,
+        "straight_source_midplane_J_per_m": 0.30683795568676525,
+        "refracted_native_midplane_J_per_m": 0.3336685481463292,
+        "matched_refracted_midplane_J_per_m": 0.30683795568676525,
+        "source_centroids_y_over_R": {
+          "straight": -0.028659181079673038,
+          "refracted": 0.0470005423775989
+        }
+      },
+      "comparisons": {
+        "projected_vs_saved": {
+          "50": {
+            "relative_L2": 0.0517616013029738,
+            "correlation": 0.998639505180859,
+            "negative_fraction_straight": 0.702825715911246,
+            "negative_fraction_refracted": 0.7020671344585625
+          },
+          "75": {
+            "relative_L2": 0.05172570090098082,
+            "correlation": 0.9973197845673889,
+            "negative_fraction_straight": 0.9730703584297364,
+            "negative_fraction_refracted": 0.9743978759719325
+          },
+          "90": {
+            "relative_L2": 0.03804158503334938,
+            "correlation": 0.9988419143050269,
+            "negative_fraction_straight": 1.0,
+            "negative_fraction_refracted": 1.0
+          },
+          "100": {
+            "relative_L2": 0.030063546678206283,
+            "correlation": 0.9993078915543281,
+            "negative_fraction_straight": 1.0,
+            "negative_fraction_refracted": 1.0
+          },
+          "115": {
+            "relative_L2": 0.031293687747922606,
+            "correlation": 0.9989504852769621,
+            "negative_fraction_straight": 1.0,
+            "negative_fraction_refracted": 1.0
+          }
+        },
+        "refracted_vs_projected_equal_heat": {
+          "50": {
+            "relative_L2": 0.7761055641583378,
+            "correlation": 0.7211266488945475,
+            "negative_fraction_straight": 0.7020671344585625,
+            "negative_fraction_refracted": 0.5073013464820785
+          },
+          "75": {
+            "relative_L2": 0.7499556291524978,
+            "correlation": 0.4748084749414444,
+            "negative_fraction_straight": 0.9743978759719325,
+            "negative_fraction_refracted": 0.9935520576521905
+          },
+          "90": {
+            "relative_L2": 0.4811375802928265,
+            "correlation": 0.8060810830715115,
+            "negative_fraction_straight": 1.0,
+            "negative_fraction_refracted": 1.0
+          },
+          "100": {
+            "relative_L2": 0.4081098814319991,
+            "correlation": 0.8600476868449604,
+            "negative_fraction_straight": 1.0,
+            "negative_fraction_refracted": 0.9996207092736583
+          },
+          "115": {
+            "relative_L2": 0.40425984184145103,
+            "correlation": 0.8155897405083029,
+            "negative_fraction_straight": 1.0,
+            "negative_fraction_refracted": 0.9996207092736583
+          }
+        }
+      },
+      "comparison_with_V29_baseline_trace": {
+        "reference_trace_sha256": "9a5496969c1fc67b253465d03b10cbfb58cc76fe2b92deac3efecf30070708f8",
+        "reference_dt_ns": 0.3,
+        "max_abs_deviation_MPa_10_115ns": 0.34013371044929386,
+        "relative_L2_10_115ns": 0.005040567040927515,
+        "p90_model_MPa": -52.71796417236322,
+        "p90_V29_MPa": -52.79681999999998
+      }
+    }
+  }
+}

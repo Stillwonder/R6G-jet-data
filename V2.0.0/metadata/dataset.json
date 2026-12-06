@@ -1,0 +1,19 @@
+{
+  "version": "2.0.0",
+  "prepared_date": "2026-12-06",
+  "status": "local release candidate; not uploaded",
+  "manuscript": "PRF third generation, byte-identical to V66 PDFs",
+  "previous_version_doi": "10.5281/zenodo.24359532",
+  "collection_doi": "10.5281/zenodo.24359531",
+  "new_version_doi": null,
+  "n_frames": 3027,
+  "n_conditions": 32,
+  "raw_survey_frames_included": 6,
+  "remaining_raw_survey_frames": "available from the corresponding author on reasonable request",
+  "orientation": "heating +y; image left incident, image right transmitted; imaging +x; jet axis z",
+  "timing": "15 us nominal survey delay; practical delay discrimination about 4 us; independent shots",
+  "energy": "nominal calibrated whole-beam Ep; no shot-by-shot energy or timestamp log",
+  "physical_model": "regularized geometric optics and linear single-phase acoustics; no bubble growth or moving interface",
+  "provenance": "current tables are from V66 model/v50_*; v50 names are algorithm lineage, not a claim that the old public archive was V50",
+  "publication_scope": "data, analysis, numerical outputs and authored reference figures; no manuscript PDFs or private review records"
+}

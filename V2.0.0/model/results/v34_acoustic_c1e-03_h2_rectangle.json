@@ -1,0 +1,22 @@
+{
+  "tag": "v34_acoustic_c1e-03_h2_rectangle",
+  "c": 0.001,
+  "h_um": 2.0,
+  "dy_um": 2.0,
+  "dz_um": 4.0,
+  "dt_ns": 0.25,
+  "profile": "rectangle",
+  "temporal_heat_integral": 0.9999999999999999,
+  "gaussian_centroid_ns": 3,
+  "time_convention": "rectangular onset / leading Gaussian FWHM edge",
+  "center_min_60_115ns_MPa": -215.33387756347656,
+  "center_min_time_ns": 90.75,
+  "Fplus50": 0.1512105017900467,
+  "pstar_MPa": 32.246811052354175,
+  "grid_shape": [
+    101,
+    101,
+    121
+  ],
+  "relativeL2_to_saved50": 3.756368187168846e-06
+}
