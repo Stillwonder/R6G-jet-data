@@ -23,7 +23,6 @@ abstract: >-
   processed records for 3027 survey frames and 32 conditions, paired-edge axis
   fitting, frozen PCA, bootstrap replay, six raw examples, physical model arrays
   and core source/solver functions. Code is separately licensed under MIT.
-  This version has not yet been assigned a version DOI at preparation time.
 identifiers:
   - type: doi
     value: "10.5281/zenodo.24359531"
