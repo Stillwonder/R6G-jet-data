@@ -9,7 +9,7 @@ The manuscript is not described as accepted or published.
 
 - Previous archived version: `10.5281/zenodo.24359532` (V1.0.0).
 - Collection DOI for all versions: `10.5281/zenodo.24359531`.
-- This version DOI: **not assigned at preparation time**. Update the top-level
+- This version DOI: 10.5281/zenodo.24944417. Update the top-level
   `doi` in CITATION.cff and metadata/dataset.json after the actual new DOI exists.
 - Development repository: https://github.com/Stillwonder/R6G-jet-data
 
