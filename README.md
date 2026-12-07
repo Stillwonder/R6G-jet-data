@@ -15,15 +15,12 @@ The manuscript is not described as accepted or published.
 This is an updated analysis of the same 3027 manually annotated shots and 32
 conditions, not an additional survey. Paired-edge straight-axis fitting and
 row-aligned masks change the per-frame features and their PCA/condition summaries.
-Current PC1 explains **89.55628659395138%** of standardized variance, compared
-with about 85.82% in the old public processing. Calibration is **5.64 um/pixel**.
-Do not mix old PCA parameters or feature tables with these files.
+Current PC1 explains **89.55628659395138%** of standardized variance. 
+Calibration is **5.64 um/pixel**.
 
 Previous releases remain historical versions. This package does not duplicate
 the old release, old PCA scores, extracted old artwork bitmaps, private review
-records, local app logs or regenerable preview products. Original development
-names such as v34/v40 in physical results identify algorithms still supporting
-the present paper; they are not automatically obsolete merely because of the name.
+records, local app logs or regenerable preview products.
 
 ## Contents
 
