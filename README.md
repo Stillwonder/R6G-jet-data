@@ -40,9 +40,7 @@ records, local app logs or regenerable preview products.
 
 The other 3021 original survey frames and the complete separate multi-delay raw
 sets are not included; they are available from the corresponding author on
-reasonable request. No new raw images are disclosed here. Reference figure PDFs
-are derived artwork, not substitutes for raw camera files. Manuscript PDFs are
-not included. Data/documentation and authored figures are CC BY 4.0; code is MIT.
+reasonable request. Data/documentation and authored figures are CC BY 4.0; code is MIT.
 
 ## Execute the portable workflow
 
