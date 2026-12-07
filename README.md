@@ -9,7 +9,7 @@ The manuscript is not described as accepted or published.
 
 - Previous archived version: `10.5281/zenodo.24359532` (V1.0.0).
 - Collection DOI for all versions: `10.5281/zenodo.24359531`.
-- This version DOI: 10.5281/zenodo.24944417. 
+- This version DOI: '10.5281/zenodo.24944417'
 - Development repository: https://github.com/Stillwonder/R6G-jet-data
 
 This is an updated analysis of the same 3027 manually annotated shots and 32
