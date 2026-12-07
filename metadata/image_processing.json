@@ -1,0 +1,48 @@
+{
+  "calibration_um_per_px": 5.64,
+  "discard_bottom_rows": 100,
+  "axis": "paired-edge straight-line fit; integer row alignment",
+  "axis_seed": "stored legacy center is an initializer only; current fit uses paired edges",
+  "axis_strip_height": 25,
+  "axis_strip_stride": 40,
+  "edge_prominence": 13,
+  "edge_separation_px": [
+    21,
+    35
+  ],
+  "axis_fit_final_tolerance_px": 2.5,
+  "roi_offsets_px": [
+    -180,
+    179
+  ],
+  "gaussian_background_radius_px": 18,
+  "threshold": "contrast > clip(percentile(contrast,97),30,65)",
+  "excluded_offsets_inclusive_px": [
+    -29,
+    29
+  ],
+  "nearest_run_max_distance_px": 68,
+  "active_axial_row_min_exterior_pixels": 9,
+  "active_axial_run_min_rows": 2,
+  "component_sample_stride": 4,
+  "component_connectivity": 4,
+  "component_min_samples": 2,
+  "bootstrap_resamples": 2000,
+  "bootstrap_rng": "numpy default_rng (PCG64)",
+  "bootstrap_seed": 502026,
+  "bootstrap_group_order": "concentration then energy; data/per_condition.csv order",
+  "bootstrap_frame_order": "data/per_frame.csv row_index",
+  "bootstrap_metric_order": [
+    "S",
+    "PC1",
+    "Ba",
+    "Bl",
+    "We",
+    "Ba_minus2",
+    "Ba_plus2"
+  ],
+  "quantile": "linear percentile [0.025,0.975]",
+  "eligibility": "Ba,Bl and axis-offset Ba use their nonblank per-frame entries; S,PC1,We use all frames",
+  "mean": "mean of eligible per-frame ratios, not ratio of pooled areas",
+  "uncertainty": "within-ensemble frame resampling; not full measurement uncertainty"
+}

@@ -1,0 +1,182 @@
+{
+  "status": "passed",
+  "prepared_date": "2026-12-07",
+  "manuscript": "PRF third generation; V66; source identities under metadata/source_snapshot.json",
+  "statistics": {
+    "frames": 3027,
+    "conditions": 32,
+    "explained_variance_ratio": 0.8955628659395328,
+    "loadings": [
+      0.4770705942062313,
+      0.4844330946159343,
+      0.5177782564188108,
+      0.5192628449681701
+    ],
+    "eigenpair_residual": 1.2161883888976235e-15,
+    "max_frozen_PC1_difference": 0.0,
+    "max_condition_numeric_difference": 0.0,
+    "all_bootstrap_intervals_replayed": true,
+    "all_state_row_counts_match": true
+  },
+  "bundled_image_reextraction": {
+    "frames_reextracted": 6,
+    "raw_mode": "six bundled originals only",
+    "max_feature_difference": 0.0,
+    "image_hashes_match": true,
+    "state_labels_not_reassigned": true
+  },
+  "supplement": {
+    "identifier_large_conditions": 30,
+    "identifier_evaluable_conditions": 28,
+    "strong_state_identifier_correlations": [
+      {
+        "condition_id": "e-4.5_775v",
+        "N": 115,
+        "distinct_frame_numbers": 109,
+        "rho_state": -0.5017822916302912,
+        "rho_PC1": 0.019316740030862596
+      },
+      {
+        "condition_id": "e-2.5_775v",
+        "N": 75,
+        "distinct_frame_numbers": 73,
+        "rho_state": 0.44371872496743764,
+        "rho_PC1": 0.5325533474224045
+      },
+      {
+        "condition_id": "e-2_775v",
+        "N": 39,
+        "distinct_frame_numbers": 39,
+        "rho_state": 0.5171523750554825,
+        "rho_PC1": 0.3419468521609306
+      }
+    ],
+    "independent_delay_inventory": 538,
+    "independent_delay_retained": 516,
+    "delay_table_reproduced": true,
+    "scope": "Derived from frozen current survey labels and archived delay decisions, not a repeat manual classification or a new raw-image screen"
+  },
+  "model": {
+    "archived_cases": [
+      {
+        "c_mol_L": 1e-05,
+        "heat_J_per_m": 0.03668639924345604,
+        "heat_centroid_y_over_R": 0.0747681664762094,
+        "transmitted_heat_fraction": 0.5437372674145086,
+        "peak_constant_property_temperature_rise_K": 2.6096769089528835,
+        "pstar_MPa": 0.7745416268993033,
+        "Fplus50": 0.7787462472915649
+      },
+      {
+        "c_mol_L": 0.0001,
+        "heat_J_per_m": 0.3336685481463228,
+        "heat_centroid_y_over_R": 0.0470005423775989,
+        "transmitted_heat_fraction": 0.5209593952424193,
+        "peak_constant_property_temperature_rise_K": 22.16956409658083,
+        "pstar_MPa": 7.044577430762186,
+        "Fplus50": 0.7088199257850647
+      },
+      {
+        "c_mol_L": 0.001,
+        "heat_J_per_m": 1.527379992900931,
+        "heat_centroid_y_over_R": -0.20802664992814507,
+        "transmitted_heat_fraction": 0.3097434460497361,
+        "peak_constant_property_temperature_rise_K": 57.41207547051182,
+        "pstar_MPa": 32.246811052353564,
+        "Fplus50": 0.1512102335691452
+      }
+    ],
+    "equal_heat_pressure_relative_L2": 0.7761055641583378,
+    "fresh_simulation_executed": true,
+    "scope": "recomputed integrals from archived sources and pressure slices; no validation against nanosecond measurements",
+    "fresh_case": "c=1e-4 mol/L; 15 mJ; 2/4 um grid; 0.25 ns",
+    "fresh_relative_L2": {
+      "q_J_m3": 0.0,
+      "p50_MPa": 0.0,
+      "center_MPa": 0.0
+    }
+  },
+  "model_code": [
+    {
+      "path": "model/compute_evolution.py",
+      "retained_functions": [
+        "run"
+      ],
+      "all_retained_function_AST_identical": true
+    },
+    {
+      "path": "model/compute_sources.py",
+      "retained_functions": [
+        "run_case",
+        "main"
+      ],
+      "all_retained_function_AST_identical": true
+    },
+    {
+      "path": "model/continuous_acoustics.py",
+      "retained_functions": [
+        "run"
+      ],
+      "all_retained_function_AST_identical": true
+    },
+    {
+      "path": "model/sigma_sensitivity_v40.py",
+      "retained_functions": [
+        "run",
+        "main"
+      ],
+      "all_retained_function_AST_identical": true
+    },
+    {
+      "path": "model/thermal_source.py",
+      "retained_functions": [
+        "calc",
+        "main"
+      ],
+      "all_retained_function_AST_identical": true
+    },
+    {
+      "path": "model/core/acoustic_response_control.py",
+      "retained_functions": [
+        "project_heat",
+        "pressure_run"
+      ],
+      "all_retained_function_AST_identical": true
+    },
+    {
+      "path": "model/core/nonlinear_ray_control.py",
+      "retained_functions": [
+        "one_ray",
+        "calculate"
+      ],
+      "all_retained_function_AST_identical": true
+    },
+    {
+      "path": "model/core/ray_geometry.py",
+      "retained_functions": [
+        "ray",
+        "caustic",
+        "integrated_distribution"
+      ],
+      "all_retained_function_AST_identical": true
+    },
+    {
+      "path": "model/core/three_dimensional_source_control.py",
+      "retained_functions": [
+        "update",
+        "acoustic",
+        "diagnostics"
+      ],
+      "all_retained_function_AST_identical": true
+    }
+  ],
+  "scope_limits": {
+    "full_raw_survey_reextracted": false,
+    "all_parameter_simulations_rerun": false,
+    "multiphase_mechanism_validated": false,
+    "uploaded": false,
+    "new_version_doi": null
+  },
+  "citation_metadata": "CITATION.cff validated against official CFF schema; new-version DOI left unassigned",
+  "python_syntax": "all distributed Python sources parse successfully"
+}

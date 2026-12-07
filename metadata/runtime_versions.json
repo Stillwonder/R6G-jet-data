@@ -1,0 +1,8 @@
+{
+  "python": "3.12.16 (main, Oct 26 2026, 14:10:56) [MSC v.1944 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "numpy": "2.3.5",
+  "scipy": "1.18.1",
+  "PIL": "13.0.0",
+  "matplotlib": "3.11.2"
+}
